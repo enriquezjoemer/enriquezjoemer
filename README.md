@@ -1,137 +1,103 @@
 <div align="center">
 
-# 👋 Hello, I'm <strong>Joemer Inao</strong>
-
+# JOEMER INAO
 ### Computer Science Graduate | Aspiring Full-Stack Developer
 
-<p>
-  Building practical solutions through code, continuous learning, and problem-solving.
-</p>
+Building practical software solutions through engineering, problem-solving, and continuous learning.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Full-Stack+Developer;Passionate+about+Software+Engineering;Learning+by+Building+Real-World+Projects;Always+Improving%2C+One+Step+at+a+Time" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Full-Stack+Web+Development;Software+Engineering+Fundamentals;Building+Projects+That+Solve+Problems;Learning+%7C+Building+%7C+Improving" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## 01. 👨‍💻 About Me
+## 01. About Me
 
-I'm **Joemer Inao**, a Computer Science graduate passionate about web development, software engineering, and technology-driven problem-solving.
+Computer Science graduate passionate about **web development, software engineering, and problem-solving**.
 
-I enjoy understanding how things work behind the scenes, exploring new technologies, and transforming ideas into practical software solutions.
+- 🎓 BS Computer Science Graduate
+- 💻 Focus: Full-Stack Web Development
+- 🧠 Interests: Software Architecture, Problem-Solving, and Technology
+- 🎯 Goal: Build reliable, scalable, and maintainable software.
+- 🌱 Mindset: Learn the fundamentals. Build with purpose. Improve consistently.
 
-I value strong programming fundamentals, clean and maintainable code, continuous improvement, and the ability to solve real-world problems through technology.
+## 02. Featured Projects
 
-- 🎓 **Education:** Bachelor of Science in Computer Science
-- 💻 **Primary Interest:** Full-Stack Web Development
-- 🧠 **Mindset:** Curious, analytical, and continuously learning
-- 🎯 **Career Goal:** Become a well-rounded Software Engineer capable of designing, developing, testing, and deploying reliable applications.
-- 🌱 **Philosophy:** Learn the fundamentals. Build with purpose. Improve consistently.
+I build practical applications to strengthen my engineering skills and solve real-world problems.
 
-## 02. 🚀 Project Highlights
+| Project | Description | Focus |
+|---|---|---|
+| Personal Portfolio | Professional website showcasing my skills and work. | Frontend, UI/UX |
+| Barangay Resident System | Resident information and record management. | PHP, MySQL, CRUD |
+| CRUD Applications | Data-driven applications with backend integration. | APIs, Database |
+| Inventory & Expense Tracker | Inventory, transactions, and expense management. | Business Logic, SQL |
 
-I believe the best way to learn software development is by applying concepts to practical projects.
+### Repository Documentation
 
-Here are some of the applications and project concepts I've explored:
+Every project repository is intended to include a dedicated `README.md` documenting:
 
-### 1. Personal Developer Portfolio
-A responsive personal website showcasing my professional background, technical skills, projects, and development journey.
+1. **Project Overview** – What it is and the problem it solves.
+2. **Purpose & Objectives** – Why it was built.
+3. **Key Features** – Main functionalities.
+4. **Technical Implementation** – Technologies and engineering concepts used.
+5. **Challenges & Solutions** – Problems encountered and how they were resolved.
+6. **Installation & Usage** – Setup instructions and live demo links.
+7. **Visual Demonstration** – Screenshots or video walkthroughs.
 
-**Focus:** Responsive design, frontend development, UI/UX, and web technologies.
+My goal is to make every repository understandable, reproducible, and easy to evaluate.
 
-### 2. Barangay Resident Record System
-A database-driven application designed to organize, manage, and maintain resident information efficiently.
+## 03. Tech Stack & Tools
 
-**Focus:** CRUD operations, database management, PHP, and MySQL.
-
-### 3. CRUD Web Applications
-Web applications demonstrating fundamental data operations and the integration between frontend interfaces, backend logic, and databases.
-
-**Focus:** Backend development, API fundamentals, and database integration.
-
-### 4. Inventory and Expense Tracking Systems
-Practical application concepts focused on managing inventory records, transactions, expenses, and financial information.
-
-**Focus:** Data organization, business logic, and application development.
-
-## 03. 📚 Currently Learning & Exploring
-
-I'm currently strengthening my software engineering foundations while developing practical full-stack development skills.
-
-### Frontend Development
+**Frontend**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React" />
 </p>
 
-- HTML5 and CSS3
-- JavaScript and TypeScript
-- React.js
-- Responsive web design
-- Component-based development
-
-### Backend Development
+**Backend**
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel&theme=dark" alt="Node.js, Express, PHP, Laravel" />
 </p>
 
-- Node.js and Express.js
-- RESTful API development
-- Server-side programming
-- Authentication and authorization
-- Backend architecture and application logic
-
-### Database Management
+**Database**
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Database technologies" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="PostgreSQL and MySQL" />
 </p>
 
-- SQL and relational databases
-- PostgreSQL and MySQL
-- Database design and normalization
-- Data modeling and relationships
-- Query optimization fundamentals
-
-### Development Tools & Workflow
+**Tools & DevOps**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman" alt="Developer tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman&theme=dark" alt="Git, GitHub, VS Code, Docker, Linux, Postman" />
 </p>
 
-- Git and GitHub
-- Visual Studio Code
-- Docker and containerization
-- Linux and command-line fundamentals
-- API testing with Postman
-- Testing, CI/CD, and deployment workflows
-
-### Software Engineering & AI-Assisted Development
-
-Beyond frameworks and programming languages, I'm investing in the engineering principles that make developers effective:
-
+**Engineering Practices**
+- REST APIs and Database Design
 - Data Structures and Algorithms
-- Object-Oriented Programming
-- Software Design Principles and Clean Code
-- System Design and Software Architecture
-- Debugging and Testing Techniques
-- AI-Assisted Development, Code Review, and Problem-Solving
+- Clean Code and Software Architecture
+- Testing, Debugging, and CI/CD
 - Application Hosting and Deployment
+- AI-Assisted Development and Code Review
 
-**My current objective:** Move beyond tutorial-based learning and develop the ability to independently design, build, test, and deploy meaningful software applications.
+## 04. Currently Learning
 
-## 04. 🎯 Hobbies & Interests
+Focused on strengthening core engineering knowledge and practical full-stack development.
 
-When I'm not coding, I enjoy activities that keep me curious, creative, and balanced.
+- JavaScript, TypeScript, and React
+- Node.js, Express.js, and REST APIs
+- PostgreSQL, SQL, and Database Design
+- Docker, Testing, CI/CD, and Deployment
+- System Design, Algorithms, and Software Architecture
+- Responsible AI-Assisted Development
 
-- 💡 Exploring emerging technologies and programming concepts
-- 🛠️ Experimenting with side projects and development tools
-- 🎮 Gaming and exploring different digital experiences
-- 🎵 Listening to music
-- 📸 Photography and capturing meaningful moments
-- 🏸 Playing badminton
-- 📖 Reading, personal development, and lifelong learning
+**Objective:** Independently design, develop, test, and deploy production-quality applications.
 
-## 05. 🤝 Let's Connect
+## 05. Beyond Coding
 
-I'm always open to learning, exchanging ideas, collaborating on projects, and connecting with fellow developers and technology enthusiasts.
+- 📸 Photography
+- 🎮 Gaming
+- 🎵 Music
+- 🏸 Badminton
+- 📚 Technology and Personal Development
+
+## 06. Connect With Me
 
 <p align="center">
   <a href="https://github.com/enriquezjoemer">
@@ -147,8 +113,6 @@ I'm always open to learning, exchanging ideas, collaborating on projects, and co
 
 <div align="center">
 
-### "Building today. Improving tomorrow. Engineering for the future."
-
-⭐ Thanks for visiting my profile!
+**Learn. Build. Engineer. Improve.**
 
 </div>
