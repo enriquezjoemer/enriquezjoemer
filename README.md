@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # JOEMER INAO
@@ -11,17 +12,23 @@ Building practical software solutions through engineering, problem-solving, and 
 
 ---
 
-## 01. About Me
+<h2>
+  <img src="https://img.shields.io/badge/01-ABOUT%20ME-58A6FF?style=for-the-badge&labelColor=161B22" height="32" alt="01 About Me" />
+</h2>
 
 Computer Science graduate passionate about **web development, software engineering, and problem-solving**.
 
-- 🎓 BS Computer Science Graduate
-- 💻 Focus: Full-Stack Web Development
-- 🧠 Interests: Software Architecture, Problem-Solving, and Technology
-- 🎯 Goal: Build reliable, scalable, and maintainable software.
-- 🌱 Mindset: Learn the fundamentals. Build with purpose. Improve consistently.
+- 🎓 **Education:** BS Computer Science Graduate
+- 💻 **Focus:** Full-Stack Web Development
+- 🧠 **Interests:** Software Architecture, Problem-Solving, and Technology
+- 🎯 **Goal:** Build reliable, scalable, and maintainable software.
+- 🌱 **Mindset:** Learn the fundamentals. Build with purpose. Improve consistently.
 
-## 02. Featured Projects
+---
+
+<h2>
+  <img src="https://img.shields.io/badge/02-FEATURED%20PROJECTS-A371F7?style=for-the-badge&labelColor=161B22" height="32" alt="02 Featured Projects" />
+</h2>
 
 I build practical applications to strengthen my engineering skills and solve real-world problems.
 
@@ -32,9 +39,9 @@ I build practical applications to strengthen my engineering skills and solve rea
 | CRUD Applications | Data-driven applications with backend integration. | APIs, Database |
 | Inventory & Expense Tracker | Inventory, transactions, and expense management. | Business Logic, SQL |
 
-### Repository Documentation
+### 📂 Repository Documentation
 
-Every project repository is intended to include a dedicated `README.md` documenting:
+Every project repository should have its own dedicated `README.md` documenting:
 
 1. **Project Overview** – What it is and the problem it solves.
 2. **Purpose & Objectives** – Why it was built.
@@ -46,29 +53,38 @@ Every project repository is intended to include a dedicated `README.md` document
 
 My goal is to make every repository understandable, reproducible, and easy to evaluate.
 
-## 03. Tech Stack & Tools
+---
 
-**Frontend**
+<h2>
+  <img src="https://img.shields.io/badge/03-TECH%20STACK%20%26%20TOOLS-3FB950?style=for-the-badge&labelColor=161B22" height="32" alt="03 Tech Stack and Tools" />
+</h2>
+
+**Frontend Development**
+
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React" />
 </p>
 
-**Backend**
+**Backend Development**
+
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel&theme=dark" alt="Node.js, Express, PHP, Laravel" />
 </p>
 
-**Database**
+**Database Management**
+
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="PostgreSQL and MySQL" />
 </p>
 
-**Tools & DevOps**
+**Development Tools & DevOps**
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman&theme=dark" alt="Git, GitHub, VS Code, Docker, Linux, Postman" />
 </p>
 
 **Engineering Practices**
+
 - REST APIs and Database Design
 - Data Structures and Algorithms
 - Clean Code and Software Architecture
@@ -76,7 +92,11 @@ My goal is to make every repository understandable, reproducible, and easy to ev
 - Application Hosting and Deployment
 - AI-Assisted Development and Code Review
 
-## 04. Currently Learning
+---
+
+<h2>
+  <img src="https://img.shields.io/badge/04-CURRENTLY%20LEARNING-D29922?style=for-the-badge&labelColor=161B22" height="32" alt="04 Currently Learning" />
+</h2>
 
 Focused on strengthening core engineering knowledge and practical full-stack development.
 
@@ -89,7 +109,11 @@ Focused on strengthening core engineering knowledge and practical full-stack dev
 
 **Objective:** Independently design, develop, test, and deploy production-quality applications.
 
-## 05. Beyond Coding
+---
+
+<h2>
+  <img src="https://img.shields.io/badge/05-BEYOND%20CODING-F778BA?style=for-the-badge&labelColor=161B22" height="32" alt="05 Beyond Coding" />
+</h2>
 
 - 📸 Photography
 - 🎮 Gaming
@@ -97,7 +121,11 @@ Focused on strengthening core engineering knowledge and practical full-stack dev
 - 🏸 Badminton
 - 📚 Technology and Personal Development
 
-## 06. Connect With Me
+---
+
+<h2>
+  <img src="https://img.shields.io/badge/06-CONNECT%20WITH%20ME-39C5CF?style=for-the-badge&labelColor=161B22" height="32" alt="06 Connect With Me" />
+</h2>
 
 <p align="center">
   <a href="https://github.com/enriquezjoemer">
@@ -113,6 +141,8 @@ Focused on strengthening core engineering knowledge and practical full-stack dev
 
 <div align="center">
 
-**Learn. Build. Engineer. Improve.**
+### Learn. Build. Engineer. Improve.
+
+⭐ Thanks for visiting my profile!
 
 </div>
